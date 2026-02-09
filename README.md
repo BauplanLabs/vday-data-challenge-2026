@@ -1,44 +1,62 @@
 # Data Valentine Challenge
-## Overview
-The "data valentine challenge" is a challenge to help data teams fix something broken in their
-stack by focusing on something specific that a busy practitioner can actually do that week (or
-within a week).
-
-Although adopting Bauplan might take more than a week, this challenge shows what can be done in a
-week (or in a few hours) with Bauplan given a specific scenario.
-
 ## Webinar information
 
-#### Webinar Title
+#### Title
 
-    Your data pipeline just broke production… and your heart 💔. Here’s how to protect both.
+    Let AI Build Your Pipelines Without Breaking Your Heart 💔 (...or Production)
 
 #### Description:
 
-    "We just onboarded a new space agency and since last night's ingestion, Mercury is flagging
-    phantom anomalies across half the fleet. Operators are wasting hours triaging events that
-    aren't real. A schema change in the raw telemetry broke our normalization — and bad data went
-    straight to production. How do we stop this from ever happening again?"
+    In this challenge, you'll use Claude Code with custom Bauplan skills to build a complete data
+    pipeline in minutes — with git-like branch isolation that makes it impossible for humans or AI
+    to corrupt production. Fast development made safe by architecture.
 
-    That's a real question from a satellite operator to Intella, the company behind mission
-    intelligence software, Mercury, that turns raw satellite telemetry into operational awareness
-    for fleet operators. When Mercury shows bad data, operators lose the situational clarity they
-    depend on to manage spacecraft. An avoidable dashboard glitch becomes a critical mission risk.
+    You’ll walk away with knowing how AI can:
+    * scaffold an entire data pipeline
+    * add automated quality gates
+    * use the WAP (Write-Audit-Publish) pattern to keep production safe
 
-    Intella came to Bauplan to make their data pipelines architecturally incapable of corrupting
-    production, even as they use AI tools to move faster. Bauplan's git-for-data model runs every
-    pipeline on an isolated branch. Data is written, audited for quality, and only then merged to
-    production. In this challenge, you'll build the same production-grade telemetry pipeline
-    Intella runs. Using Claude Code with custom Bauplan skills, you will: scaffold extract,
-    transform, and load steps through a conversation with AI; add automated quality gates; and
-    watch the WAP (Write-Audit-Publish) pattern block bad data from reaching production.
+## Challenge Overview
+The "data valentine challenge" is a demo of how a product or tool can address a scenario that data
+teams may come across when there is something broken in their tech stack. The demo focuses on
+something specific that a busy practitioner can actually do that week (or within a week).
 
-    The key insight: Bauplan's branch isolation protects your production data while you let AI
-    build your pipelines. Catch bad data before it ships. Always. This is what Intella chose:
-    AI-assisted development speed with zero production risk. This pattern works for satellite
-    mission intelligence and it will work for your stack too.
+Although it may take more than a week to convince your company to adopt Bauplan, this challenge
+shows what can be done in a week (or in a few hours) with Bauplan given a specific scenario.
 
-## Technical details
+### Scenario
+Imagine you're developing software that looks for data anomalies. Having "bad" data can
+significantly impact sensitivity to recognize anomalies and if that bad data is inconsistent it can
+make it difficult to know when your software is inaccurate or imprecise. In other words, if you're
+inconsistently allowing invalid data into your system then you're making a hard problem impossible.
 
-Architecture, dependencies, setup, and other technical information can be found in another README
-(todo).
+This scenario is based on a use case for Intella, a tech company developing a satellite operations
+software called "Mercury", and how they ensure that their services are as reliable as possible.
+Mercury uses machine learning to detect when satellite telemetry (health and status information)
+shows anomalies which may mean defective or deteriorating hardware. Satellite operators use Mercury
+to monitor their fleet of satellites to know when satellite communications and data are reliable
+and available.
+
+In this demo, we explore how a bad data pipeline can be prevented (or fixed) using Bauplan's
+git-for-data framework. We build a production-grade data ingestion pipeline for telemetry of a
+simple class of satellites using Claude Code, Bauplan skills, and custom skills that uses a
+write-audit-publish (WAP) workflow. We then discuss subsequent benefits such as how Bauplan can
+improve confident usage of AI tools to develop faster with safe access to lakehouse data without
+polluting the lakehouse itself.
+
+The key insight: Bauplan's branch isolation protects your production data while you let AI
+build your pipelines. This pattern works for satellite mission intelligence and it will work for
+your stack too.
+
+### Layout
+
+At the top level of this repository, you'll find what we used to bootstrap the scenario. Then there
+are two useful directories we will work from:
+
+- `narration`
+- `challenged_pipeline`
+
+The `narration` directory will hold our LLM prompts we provide to Claude Code, while the
+`challenged_pipeline` directory will hold the pipeline we initially develop and then fix. Each
+directory will also hold relevant documentation.
+
