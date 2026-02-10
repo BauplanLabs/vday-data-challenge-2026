@@ -1,0 +1,17 @@
+[project]
+name = "vday-data-challenge-2026"
+version = "0.1.0"
+description = "Valentine Data Challenge - AI-powered data pipeline development with Bauplan"
+requires-python = ">=3.12"
+dependencies = [
+    "bauplan",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.uv]
+dev-dependencies = []
