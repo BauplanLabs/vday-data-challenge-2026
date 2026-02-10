@@ -54,7 +54,7 @@ Create a Python script that ingests data from S3 into a bronze table on a stagin
 
 ### Script Template
 
-Create `scripts/ingest_bronze.py`:
+Create `lakehouse_workflow/ingest_bronze.py`:
 
 ```python
 """
@@ -226,8 +226,8 @@ bauplan table get telemetry.signal
 
 Track your progress through the initialization:
 
-- [ ] Step A.1: Create `scripts/ingest_bronze.py`
-- [ ] Step A.2: Run ingestion script: `python scripts/ingest_bronze.py`
+- [ ] Step A.1: Create `lakehouse_workflow/ingest_bronze.py`
+- [ ] Step A.2: Run ingestion script: `python lakehouse_workflow/ingest_bronze.py`
 - [ ] Step A.3: Verify staging branch created
 - [ ] Step B.1: Create `challenged_pipeline/` directory
 - [ ] Step B.2: Generate UUID and create `bauplan_project.yml`
