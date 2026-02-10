@@ -8,6 +8,10 @@ This iteration sets up a basic data ingestion workflow that will later reveal ch
 
 ## Prerequisites
 
+**Repository Setup**:
+- Ensure dependencies are installed: `uv sync --all-extras --all-groups`
+- This installs the Bauplan SDK and other required packages
+
 **Bauplan MCP Server (Optional but Recommended)**:
 - For enhanced integration, set up the Bauplan MCP server from https://github.com/BauplanLabs/bauplan-mcp-server
 - Quick setup:
