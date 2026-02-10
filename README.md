@@ -51,12 +51,16 @@ your stack too.
 ### Layout
 
 At the top level of this repository, you'll find what we used to bootstrap the scenario. Then there
-are two useful directories we will work from:
+are three useful directories we will work from:
 
-- `narration`
-- `challenged_pipeline`
+- `narration` - Narrative iterations that guide the demo
+- `lakehouse_workflow` - Python scripts for lakehouse operations
+- `challenged_pipeline` - Bauplan data pipeline developed during the challenge
 
-The `narration` directory will hold our LLM prompts we provide to Claude Code, while the
-`challenged_pipeline` directory will hold the pipeline we initially develop and then fix. Each
-directory will also hold relevant documentation.
+## Getting Started
 
+To begin the Valentine Data Challenge, prompt your LLM with:
+
+> I would like to start the Valentine Data Challenge story.
+
+The LLM will guide you through the narrative iterations in the `narration/` directory, starting with `00-introduction.md`.

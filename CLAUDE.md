@@ -34,9 +34,18 @@ vday-data-challenge-2026/
 │   ├── 00-introduction.md       # Initialize the problematic scenario
 │   ├── 01-*.md                  # Next iteration (TBD)
 │   └── ...
-└── challenged_pipeline/         # Pipeline code developed during the challenge
+├── lakehouse_workflow/          # Python scripts for lakehouse operations
+└── challenged_pipeline/         # Bauplan data pipeline developed during the challenge
 ```
 
 ## Getting Started
 
-Read the `README.md` for the full scenario context, then begin with `narration/00-introduction.md` to start the challenge.
+This repository contains a demo that is narrated and described by markdown files in the `narration/` directory. Each numbered file represents a chapter that guides you through building production-grade data pipelines with Bauplan.
+
+To run the demo:
+1. Read the `README.md` for the full scenario context
+2. Begin with `narration/00-introduction.md` to initialize the challenge scenario
+3. Follow the TODO lists and instructions in each iteration file
+4. Complete each iteration before moving to the next
+
+**Note:** If a user asks to "start the Valentine Data Challenge story," this should be considered a request to start the demo by following the narrative iterations in the `narration/` directory.
