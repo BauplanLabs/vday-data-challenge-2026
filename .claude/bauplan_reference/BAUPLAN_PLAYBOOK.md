@@ -12,7 +12,7 @@ Assume the assistant can:
 - run Python locally (for SDK scripts and tests)
 
 Preference: do not use the Bauplan MCP server. Use the full tool surface via:
-- Local CLI reference: `.claude/reference/bauplan_cli.md`
+- Local CLI reference: `.claude/bauplan_reference/cli.md`
 - PySDK reference: `https://docs.bauplanlabs.com/reference/bauplan`
 
 Authoritative fallback sources (when local references are missing or stale):
@@ -57,7 +57,7 @@ Is this a code generation or repo-editing task?
 When emitting CLI commands or SDK code, verify syntax before final output.
 
 1) Check references:
-   - `.claude/bauplan_reference/bauplan_cli.md`
+   - `.claude/bauplan_reference/cli.md`
    - `https://docs.bauplanlabs.com/reference/bauplan`
 
 2) Confirm with CLI help when possible:

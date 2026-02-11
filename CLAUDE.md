@@ -63,12 +63,24 @@ Environment variables can be customized and loaded using an env file (example pr
 
 **Troubleshooting**: For authentication and other common issues, see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
-### Command Execution
+### Bauplan CLI
+
+Check `.claude/bauplan_reference/cli.md` for CLI command usage.
 
 When running Bauplan commands:
 
-1. Use standard `bauplan` CLI commands via Bash
+1. Use standard `bauplan` CLI commands
 2. If CLI commands fail, use `uvx bauplan` (runs without the CLI globally installed)
+   - First try without explicit profile (uses `default` profile): `uvx bauplan <command>`
+   - If that fails, fallback to `lake_agent` profile: `uvx bauplan --profile lake_agent <command>`
+
+### Bauplan SDK
+
+When writing Python code that uses the Bauplan SDK:
+- Check `https://docs.bauplanlabs.com/reference/bauplan` for API usage.
+  - Ask for permission first.
+  - Cache it in `.claude/bauplan_reference/sdk.md`
+
 
 ### Hard Safety Rules
 
