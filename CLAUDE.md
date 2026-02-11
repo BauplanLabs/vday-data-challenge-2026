@@ -48,4 +48,37 @@ To run the demo:
 3. Follow the TODO lists and instructions in each iteration file
 4. Complete each iteration before moving to the next
 
-**Note:** If a user asks to "start the Valentine Data Challenge story," this should be considered a request to start the demo by following the narrative iterations in the `narration/` directory.
+Note: If a user asks to "start the Valentine Data Challenge story," this should be considered a request to start the demo by following the narrative iterations in the `narration/` directory.
+
+## Bauplan Integration
+
+This demo uses Bauplan as the data lakehouse platform. For general Bauplan usage patterns, workflows, and safety rules, see [BAUPLAN_PLAYBOOK.md](.claude/bauplan_reference/BAUPLAN_PLAYBOOK.md).
+
+**Authentication**: When Python SDK or CLI are used, this demo attempts authentication in the following order:
+1. Default profile from `~/.bauplan/config.yml`
+2. `lake_agent` profile from `~/.bauplan/config.yml`
+3. `BAUPLAN_API_KEY` environment variable
+
+Environment variables can be customized and loaded using an env file (example provided as `.env.example`).
+
+**Troubleshooting**: For authentication and other common issues, see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
+### Demo-Specific Command Execution
+
+For this demo, the command execution order differs from the general playbook:
+
+1. Bauplan MCP tools - Use MCP server tools when available (provides standardized access and controls which API key is used)
+2. Bauplan CLI commands - Use standard `bauplan` commands via Bash when MCP tools are not available
+3. `uvx bauplan` - Use when CLI commands fail (runs without the CLI globally installed)
+
+This demo prioritizes MCP tools to demonstrate standardized AI-assisted workflows and ensure consistent API key usage. In production scenarios, the general playbook's preference for CLI/SDK direct usage typically applies.
+
+### Hard Safety Rules
+
+From the Bauplan playbook, these rules are non-negotiable:
+
+1. Never publish by writing directly on `main`. Use a user branch and merge to publish.
+2. Never import data into `main`.
+3. Before merging into `main`, run `bauplan branch diff main` and review changes.
+4. Prefer `bauplan run --dry-run` during iteration (faster and safer).
+5. When handling external API keys, do not hardcode them in code or commit them.

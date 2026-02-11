@@ -32,12 +32,18 @@ This iteration sets up a basic data ingestion workflow that will later reveal ch
 - [ ] Check if custom skill `initialize-challenge-scenario` exists
 
 ### Phase 2: Custom Skill Creation
+
+A custom skill can help direct the LLM down a certain path. Here, we want the skill to create an initial, naive workflow that later narrative iterations will develop into a WAP workflow.
+
 - [ ] Create custom skill `initialize-challenge-scenario` with S3 data ingestion workflow (if needed)
 - [ ] Implement step A: Ingest data from S3 bucket `bauplan-alpha-user-import-uploads` path `user-uploads/case-study-intella/telemetry/raw/` into `telemetry.signal_bronze` in staging branch
 - [ ] Implement step B: Create pipeline `ingest-bronze-telemetry` that selects from `telemetry.signal_bronze` and materializes into `telemetry.signal`
 - [ ] Implement step C: Merge staging branch into main
 
 ### Phase 3: Execution
+
+Run the skill to initialize a naive workflow, preparing for the next iteration (Iteration 01: In plain sight).
+
 - [ ] Run the `initialize-challenge-scenario` skill to initialize code for the data challenge
 
 ## Technical Details
