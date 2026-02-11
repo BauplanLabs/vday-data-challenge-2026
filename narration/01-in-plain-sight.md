@@ -61,3 +61,4 @@ Without transactional branches, other lakehouse platforms materialize data befor
 validations. Some lakehouse platforms are able to validate data in a database transaction, but when
 the validation fails the data is also lost (rolled back); this makes incorrect data transient and
 makes debugging and triage more difficult.
+
