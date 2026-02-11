@@ -8,22 +8,10 @@ This iteration sets up a basic data ingestion workflow that will later reveal ch
 
 ## Prerequisites
 
-**Repository Setup**:
 - Ensure dependencies are installed: `uv sync --all-extras --all-groups`
-- This installs the Bauplan SDK and other required packages
-
-**Bauplan MCP Server (Optional but Recommended)**:
-- For enhanced integration, set up the Bauplan MCP server from https://github.com/BauplanLabs/bauplan-mcp-server
-- Quick setup:
-  ```bash
-  git clone https://github.com/BauplanLabs/bauplan-mcp-server.git
-  cd bauplan-mcp-server
-  uv sync
-  uv run python main.py --transport streamable-http
-  claude mcp add -t http mcp-bauplan http://localhost:8000/mcp
-  ```
-- The MCP server can provide standardized access to bauplan for LLMs (controlling which API key is used)
-- `uvx bauplan` can also be used to run bauplan commands without the CLI globally installed
+  - this installs the Bauplan SDK and other required packages
+- If `bauplan` CLI commands fail, use `uvx bauplan` to run commands
+  - `uvx bauplan` doesn't require the CLI to be globally installed
 
 ## TODO List
 
