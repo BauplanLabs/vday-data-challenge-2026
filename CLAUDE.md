@@ -63,15 +63,12 @@ Environment variables can be customized and loaded using an env file (example pr
 
 **Troubleshooting**: For authentication and other common issues, see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
-### Demo-Specific Command Execution
+### Command Execution
 
-For this demo, the command execution order differs from the general playbook:
+When running Bauplan commands:
 
-1. Bauplan MCP tools - Use MCP server tools when available (provides standardized access and controls which API key is used)
-2. Bauplan CLI commands - Use standard `bauplan` commands via Bash when MCP tools are not available
-3. `uvx bauplan` - Use when CLI commands fail (runs without the CLI globally installed)
-
-This demo prioritizes MCP tools to demonstrate standardized AI-assisted workflows and ensure consistent API key usage. In production scenarios, the general playbook's preference for CLI/SDK direct usage typically applies.
+1. Use standard `bauplan` CLI commands via Bash
+2. If CLI commands fail, use `uvx bauplan` (runs without the CLI globally installed)
 
 ### Hard Safety Rules
 
