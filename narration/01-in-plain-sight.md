@@ -19,6 +19,7 @@ impact than they first anticipated, and so they begin their investigation.
     - Bauplan table configuration, 1 table: `SILVER_TABLE_NAMESPACE`, `SILVER_TABLE_NAME`
   - [ ] Create data validation pipeline in directory `validation_pipeline/`
     - Use `bauplan-new-pipeline` skill to create data pipeline
+    - Prefer PyArrow or datafusion-python for pipeline functions
     - [ ] Implement validation: `value` column contains only values of type `double` (`float64`)
     - [ ] Implement validation: No nulls in `value`, `dateTime`, or `signal` columns
     - [ ] Implement validation: Composite key `signal, dateTime` is unique

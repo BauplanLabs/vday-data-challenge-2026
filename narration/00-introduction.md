@@ -62,6 +62,7 @@ The workflow scripts use the Bauplan SDK to orchestrate ingestion of satellite t
       - For silver layer, 1 table: `SILVER_TABLE_NAMESPACE`, `SILVER_TABLE_NAME`
   - [ ] Create data pipeline in directory `challenged_pipeline/`
     - Use `bauplan-new-pipeline` skill to create data pipeline
+    - Prefer PyArrow or datafusion-python for pipeline functions
     - From bronze layer to silver layer
     - Simple pass-through (naive, no quality checks yet)
   - [ ] Run the data pipeline ("challenged pipeline") on staging branch
